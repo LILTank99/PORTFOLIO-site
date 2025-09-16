@@ -1,0 +1,79 @@
+import { Card, CardContent } from '@/components/ui/card';
+import { GraduationCap, Code, Coffee, Users } from 'lucide-react';
+
+export default function About() {
+  return (
+    <section id="about" className="py-20 bg-white">
+      <div className="container mx-auto px-4">
+        <div className="max-w-6xl mx-auto">
+          <div className="text-center mb-16">
+            <h2 className="text-4xl md:text-5xl font-bold mb-4 bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">
+              About Me
+            </h2>
+            <p className="text-xl text-gray-600 max-w-2xl mx-auto">
+              Get to know more about my journey, education, and what drives my passion for technology
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-2 gap-12 items-center mb-16">
+            <div className="space-y-6">
+              <h3 className="text-2xl font-semibold text-gray-800 mb-4">My Story</h3>
+              <p className="text-gray-700 leading-relaxed">
+                I'm a dedicated Computer Science student with a passion for solving complex problems through 
+                innovative software solutions. My journey began with curiosity about how technology shapes our 
+                world, and has evolved into a deep commitment to creating meaningful applications.
+              </p>
+              <p className="text-gray-700 leading-relaxed">
+                Currently in my junior year, I've gained hands-on experience through various projects, 
+                internships, and collaborative work. I'm particularly interested in full-stack development, 
+                machine learning, and creating user-centered applications that make a positive impact.
+              </p>
+              <p className="text-gray-700 leading-relaxed">
+                When I'm not coding, you can find me contributing to open-source projects, participating 
+                in hackathons, or exploring the latest trends in technology and software development.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-2 gap-4">
+              <Card className="hover:shadow-lg transition-shadow">
+                <CardContent className="p-6 text-center">
+                  <GraduationCap className="w-12 h-12 mx-auto mb-4 text-blue-600" />
+                  <h4 className="font-semibold text-gray-800 mb-2">Education</h4>
+                  <p className="text-sm text-gray-600">Computer Science Major</p>
+                  <p className="text-sm text-gray-600">Expected 2025</p>
+                </CardContent>
+              </Card>
+
+              <Card className="hover:shadow-lg transition-shadow">
+                <CardContent className="p-6 text-center">
+                  <Code className="w-12 h-12 mx-auto mb-4 text-purple-600" />
+                  <h4 className="font-semibold text-gray-800 mb-2">Projects</h4>
+                  <p className="text-sm text-gray-600">15+ Completed</p>
+                  <p className="text-sm text-gray-600">Web & Mobile Apps</p>
+                </CardContent>
+              </Card>
+
+              <Card className="hover:shadow-lg transition-shadow">
+                <CardContent className="p-6 text-center">
+                  <Coffee className="w-12 h-12 mx-auto mb-4 text-orange-600" />
+                  <h4 className="font-semibold text-gray-800 mb-2">Experience</h4>
+                  <p className="text-sm text-gray-600">2+ Years</p>
+                  <p className="text-sm text-gray-600">Development</p>
+                </CardContent>
+              </Card>
+
+              <Card className="hover:shadow-lg transition-shadow">
+                <CardContent className="p-6 text-center">
+                  <Users className="w-12 h-12 mx-auto mb-4 text-green-600" />
+                  <h4 className="font-semibold text-gray-800 mb-2">Collaboration</h4>
+                  <p className="text-sm text-gray-600">Team Player</p>
+                  <p className="text-sm text-gray-600">Open Source</p>
+                </CardContent>
+              </Card>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
